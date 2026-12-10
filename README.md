@@ -42,8 +42,6 @@
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Riya1234-ux&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riya1234-ux&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Riya1234-ux&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Riya1234-ux&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
-
-
