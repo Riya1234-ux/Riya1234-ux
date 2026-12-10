@@ -28,28 +28,24 @@
 
 ### 🔭 Research Interests
 
-- Speech & Audio Processing
-- Natural Language Processing
-- Self-Supervised Learning
-- Representation Learning
-- Large Language Models
+- Speech Processing & Pronunciation Assessment
+- Natural Language Processing & Computational Linguistics
+- LLM-based Evaluation & Language Assessment
+- Mechanistic Interpretability & Representation Probing
+- Rubric-aware Evaluation and Rater Effects
+- Representation Learning & Self-Supervised Learning
+- LLM Homogenization and Knowledge Collapse
 
 ### 🛠️ Languages and Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,matlab,mysql,pytorch,tensorflow,sklearn,git,github,docker,fastapi,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,matlab,mysql,pytorch,tensorflow,sklearn,googlecolab,git,github,docker,fastapi,vscode" />
 </p>
 
 
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Riya1234-ux&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riya1234-ux&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
----
-
-<p align="center">
-  <i>Building, experimenting and researching at the intersection of AI and language technologies.</i>
+  <img src="https://github-stats-extended.vercel.app/api?username=Riya1234-ux&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Riya1234-ux&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
