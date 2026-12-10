@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **machine learning,building API-based projects.**
 
-- 👨‍💻 All of my projects are available at [https://github.com/Riya1234-ux/Riya1234-ux.git](https://github.com/Riya1234-ux/Riya1234-ux.git)
+- 👨‍💻 All of my projects are available at [https://github.com/Riya1234-ux/Riya1234-ux.git](https://github.com/Riya1234-ux)
 
 - 📫 How to reach me **riyapaultsk2@gmail.com**
 
