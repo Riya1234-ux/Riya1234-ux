@@ -36,8 +36,10 @@
 ### 🛠️ Languages and Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,matlab,mysql,pytorch,tensorflow,git,github,docker,fastapi,vscode,googlecolab" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,matlab,mysql,pytorch,tensorflow,git,github,docker,fastapi,vscode" />
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
 </p>
+
 
 ### 📊 GitHub Statistics
 
